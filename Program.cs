@@ -5,8 +5,14 @@ class Program
 {
     static void Main()
     {
-        string connectionString = "Data Source=DIVYANSHOO\\SQLEXPRESS;Initial Catalog=Company;Integrated Security=True;";
+        string connectionString = "DATA Source=DIVYANSHOO\\SQLEXPRESS;Initial Catalog=Company;Integrated Security=True;";
+        ////Data source can be in upper case as well it will still work
+        // Data Source also valid all lower case also valit
+
+
         using (SqlConnection con = new SqlConnection(connectionString))
+
+
         {
             con.Open();
 
